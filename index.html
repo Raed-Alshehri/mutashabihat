@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المتشابهات في القرآن الكريم</title>
+    <meta name="claude:search" content="Arabic reading site for people memorising the Quran. Pick one of the 114 surahs to see its similar verses (mutashabihat) side by side, with the differing words highlighted and a short memory rule for telling them apart. Right-to-left cards, light and dark." />
+    <meta name="theme-color" content="#0f5a40" />
+    <script>
+      // the reader's saved look, else the device's, before the first paint (src/hooks/useTheme.js)
+      {
+        let t;
+        try { t = localStorage.getItem('theme'); } catch {}
+        if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      }
+    </script>
+    <link rel="icon" href="data:," />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/quran-arabic-400-COd2s7gK.woff2" />
+    <script type="module" crossorigin src="./assets/index-M9D8N1P-.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CtBQF_p5.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
