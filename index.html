@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المتشابهات في القرآن الكريم</title>
+    <meta name="claude:search" content="Arabic reading site for people memorising the Quran. Pick one of the 114 surahs to see its similar verses (mutashabihat) side by side, with the differing words highlighted and a short memory rule for telling them apart. Right-to-left cards, light and dark." />
+    <meta name="theme-color" content="#0f5a40" />
+    <script>
+      // the reader's saved look, else the device's, before the first paint (src/hooks/useTheme.js)
+      {
+        let t;
+        try { t = localStorage.getItem('theme'); } catch {}
+        if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      }
+    </script>
+    <meta name="description" content="الآيات المتشابهة في اللفظ جنبًا إلى جنب، وما يعين على التفريق بينها في الحفظ." />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="ar_SA" />
+    <meta property="og:url" content="https://raed-alshehri.github.io/mutashabihat/" />
+    <meta property="og:title" content="المتشابهات في القرآن الكريم" />
+    <meta property="og:description" content="الآيات المتشابهة في اللفظ جنبًا إلى جنب، وما يعين على التفريق بينها في الحفظ." />
+    <meta property="og:image" content="https://raed-alshehri.github.io/mutashabihat/share.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-title" content="المتشابهات" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/quran-arabic-400-COd2s7gK.woff2" />
+    <script type="module" crossorigin src="./assets/index-JrLHhrJj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-_6vTVD9u.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
